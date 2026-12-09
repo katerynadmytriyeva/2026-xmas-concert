@@ -1,0 +1,1 @@
+Place authorized, pre-cut MP3 files here: silent-night.mp3, away-in-a-manger.mp3, always-with-me-always-with-you.mp3, smells-like-teen-spirit.mp3, sultans-of-swing.mp3. Each must start at the beginning of the intended accompaniment and end at its intended stopping point.
